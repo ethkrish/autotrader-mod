@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "autotrader",
+  "version": "0.1.0",
+  "name": "AutoTrader",
+  "description": "QoL mod: buys items from a chosen villager trade and deposits them into a chest.",
+  "authors": ["you"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.autotrader.AutoTraderClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  }
+}
